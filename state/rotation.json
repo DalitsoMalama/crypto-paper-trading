@@ -7,12 +7,12 @@
  },
  "risk": {
   "peak": 10000,
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "day_start_equity": 10000,
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2026-12-05 00:00:00+00:00",
+ "last_bar": "2026-12-06 00:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -346,86 +346,90 @@
   [
    "2026-12-06T19:31:30.707214+00:00",
    10000
+  ],
+  [
+   "2026-12-07T01:28:48.947811+00:00",
+   10000
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 43027.7,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 46385.8,
    "entry": false,
    "exit": true,
-   "text": "rank #9 | 14-bar return -28.4% | above average: no | BTC above 50-day average: no"
+   "text": "rank #9 | 14-bar return -24.2% | above average: no | BTC above 50-day average: no"
   },
   "ETH/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 1328.03,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 1430.68,
    "entry": false,
    "exit": true,
-   "text": "rank #7 | 14-bar return -21.1% | above average: no | BTC above 50-day average: no"
+   "text": "rank #6 | 14-bar return -16.9% | above average: no | BTC above 50-day average: no"
   },
   "SOL/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 56.56,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 61.14,
    "entry": false,
    "exit": true,
-   "text": "rank #5 | 14-bar return -19.4% | above average: no | BTC above 50-day average: no"
+   "text": "rank #3 | 14-bar return -13.4% | above average: no | BTC above 50-day average: no"
   },
   "XRP/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 0.73715,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 0.76939,
    "entry": false,
    "exit": true,
-   "text": "rank #6 | 14-bar return -20.7% | above average: no | BTC above 50-day average: no"
+   "text": "rank #7 | 14-bar return -17.0% | above average: no | BTC above 50-day average: no"
   },
   "ADA/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 0.122015,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 0.1289,
    "entry": false,
    "exit": true,
-   "text": "rank #1 | 14-bar return -15.3% | above average: no | BTC above 50-day average: no"
+   "text": "rank #1 | 14-bar return -10.8% | above average: no | BTC above 50-day average: no"
   },
   "DOGE/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 0.0445131,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 0.0490274,
    "entry": false,
    "exit": true,
-   "text": "rank #4 | 14-bar return -19.3% | above average: no | BTC above 50-day average: no"
+   "text": "rank #2 | 14-bar return -11.3% | above average: no | BTC above 50-day average: no"
   },
   "AVAX/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 5.351,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 5.679,
    "entry": false,
    "exit": true,
-   "text": "rank #3 | 14-bar return -18.6% | above average: no | BTC above 50-day average: no"
+   "text": "rank #5 | 14-bar return -14.9% | above average: no | BTC above 50-day average: no"
   },
   "LINK/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 7.2726,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 7.55303,
    "entry": false,
    "exit": true,
-   "text": "rank #2 | 14-bar return -15.4% | above average: no | BTC above 50-day average: no"
+   "text": "rank #4 | 14-bar return -14.2% | above average: no | BTC above 50-day average: no"
   },
   "BNB/USD": {
-   "bar": "2026-12-05 00:00:00+00:00",
-   "close": 424.76,
+   "bar": "2026-12-06 00:00:00+00:00",
+   "close": 458.06,
    "entry": false,
    "exit": true,
-   "text": "rank #8 | 14-bar return -22.4% | above average: no | BTC above 50-day average: no"
+   "text": "rank #8 | 14-bar return -18.0% | above average: no | BTC above 50-day average: no"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2026-12-06T19:31:30.707214+00:00",
+ "updated_at": "2026-12-07T01:28:48.947811+00:00",
  "equity": 10000,
  "prices": {
-  "BTC/USD": 46118.3,
-  "ETH/USD": 1437.75,
-  "SOL/USD": 61.77,
-  "XRP/USD": 0.76782,
-  "ADA/USD": 0.128348,
-  "DOGE/USD": 0.0492125,
-  "AVAX/USD": 5.679,
-  "LINK/USD": 7.5213,
-  "BNB/USD": 458.03
+  "BTC/USD": 46120.5,
+  "ETH/USD": 1430.81,
+  "SOL/USD": 60.53,
+  "XRP/USD": 0.76722,
+  "ADA/USD": 0.128284,
+  "DOGE/USD": 0.0488798,
+  "AVAX/USD": 5.654,
+  "LINK/USD": 7.51734,
+  "BNB/USD": 455.81
  },
  "error": null
 }
