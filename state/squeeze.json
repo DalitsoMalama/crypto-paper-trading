@@ -12,7 +12,7 @@
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2026-12-07 20:00:00+00:00",
+ "last_bar": "2026-12-08 04:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -358,54 +358,58 @@
   [
    "2026-12-08T00:00:38.533100+00:00",
    10000
+  ],
+  [
+   "2026-12-08T10:51:14.324347+00:00",
+   10000
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2026-12-07 20:00:00+00:00",
-   "close": 47400.0,
+   "bar": "2026-12-08 04:00:00+00:00",
+   "close": 47592.1,
    "entry": false,
    "exit": false,
-   "text": "band width percentile 79% | close 4.74e+04 vs upper 4.951e+04 | volume 0.5x average"
+   "text": "band width percentile 78% | close 4.759e+04 vs upper 4.944e+04 | volume 0.5x average"
   },
   "ETH/USD": {
-   "bar": "2026-12-07 20:00:00+00:00",
-   "close": 1442.16,
+   "bar": "2026-12-08 04:00:00+00:00",
+   "close": 1441.28,
    "entry": false,
    "exit": false,
-   "text": "band width percentile 84% | close 1442 vs upper 1544 | volume 0.4x average"
+   "text": "band width percentile 77% | close 1441 vs upper 1526 | volume 0.3x average"
   },
   "SOL/USD": {
-   "bar": "2026-12-07 20:00:00+00:00",
-   "close": 59.09,
-   "entry": false,
-   "exit": true,
-   "text": "band width percentile 82% | close 59.09 vs upper 64.17 | volume 0.5x average"
-  },
-  "XRP/USD": {
-   "bar": "2026-12-07 20:00:00+00:00",
-   "close": 0.78688,
+   "bar": "2026-12-08 04:00:00+00:00",
+   "close": 59.48,
    "entry": false,
    "exit": false,
-   "text": "band width percentile 77% | close 0.7869 vs upper 0.8133 | volume 0.3x average"
+   "text": "band width percentile 79% | close 59.48 vs upper 63.9 | volume 0.3x average"
+  },
+  "XRP/USD": {
+   "bar": "2026-12-08 04:00:00+00:00",
+   "close": 0.79057,
+   "entry": false,
+   "exit": false,
+   "text": "band width percentile 78% | close 0.7906 vs upper 0.8182 | volume 0.2x average"
   },
   "LINK/USD": {
-   "bar": "2026-12-07 20:00:00+00:00",
-   "close": 7.41762,
+   "bar": "2026-12-08 04:00:00+00:00",
+   "close": 7.41117,
    "entry": false,
    "exit": true,
-   "text": "band width percentile 69% | close 7.418 vs upper 7.976 | volume 0.3x average"
+   "text": "band width percentile 42% | close 7.411 vs upper 7.769 | volume 0.4x average"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2026-12-08T00:00:38.533100+00:00",
+ "updated_at": "2026-12-08T10:51:14.324347+00:00",
  "equity": 10000,
  "prices": {
-  "BTC/USD": 47426.0,
-  "ETH/USD": 1440.64,
-  "SOL/USD": 59.05,
-  "XRP/USD": 0.78627,
-  "LINK/USD": 7.41047
+  "BTC/USD": 47398.1,
+  "ETH/USD": 1444.0,
+  "SOL/USD": 59.8,
+  "XRP/USD": 0.7928,
+  "LINK/USD": 7.46246
  },
  "error": null
 }
