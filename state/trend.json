@@ -12,7 +12,7 @@
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2026-12-30 04:00:00+00:00",
+ "last_bar": "2026-12-30 12:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -650,38 +650,42 @@
   [
    "2026-12-30T10:35:43.659338+00:00",
    10000
+  ],
+  [
+   "2026-12-30T18:01:40.824573+00:00",
+   10000
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2026-12-30 04:00:00+00:00",
-   "close": 48571.3,
-   "entry": false,
-   "exit": true,
-   "text": "uptrend=no | bullish: - | bearish: EMA trend | RSI 51"
-  },
-  "ETH/USD": {
-   "bar": "2026-12-30 04:00:00+00:00",
-   "close": 1573.18,
-   "entry": false,
-   "exit": true,
-   "text": "uptrend=no | bullish: - | bearish: EMA trend | RSI 55"
-  },
-  "SOL/USD": {
-   "bar": "2026-12-30 04:00:00+00:00",
-   "close": 59.99,
+   "bar": "2026-12-30 12:00:00+00:00",
+   "close": 48835.1,
    "entry": false,
    "exit": true,
    "text": "uptrend=no | bullish: - | bearish: EMA trend | RSI 53"
+  },
+  "ETH/USD": {
+   "bar": "2026-12-30 12:00:00+00:00",
+   "close": 1575.94,
+   "entry": false,
+   "exit": true,
+   "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 55"
+  },
+  "SOL/USD": {
+   "bar": "2026-12-30 12:00:00+00:00",
+   "close": 59.91,
+   "entry": false,
+   "exit": true,
+   "text": "uptrend=no | bullish: - | bearish: EMA trend | RSI 52"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2026-12-30T10:35:43.659338+00:00",
+ "updated_at": "2026-12-30T18:01:40.824573+00:00",
  "equity": 10000,
  "prices": {
-  "BTC/USD": 48520.1,
-  "ETH/USD": 1570.76,
-  "SOL/USD": 60.08
+  "BTC/USD": 48368.6,
+  "ETH/USD": 1554.75,
+  "SOL/USD": 58.75
  },
  "error": null
 }
