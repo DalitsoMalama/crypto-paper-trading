@@ -8,11 +8,11 @@
     "qty": 0.943840119576385,
     "entry_price": 1582.07064,
     "entry_fee": 1.493221742035888,
-    "stop": 1524.7492296995856,
+    "stop": 1529.7957132924719,
     "take": Infinity,
     "opened_at": "2026-12-31 19:25:02.392281+00:00",
     "note": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 57",
-    "highest": 1624.66
+    "highest": 1627.51
    }
   },
   "trades": []
@@ -24,7 +24,7 @@
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2027-01-01 12:00:00+00:00",
+ "last_bar": "2027-01-01 16:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -694,38 +694,42 @@
   [
    "2027-01-01T16:39:25.733998+00:00",
    10026.58
+  ],
+  [
+   "2027-01-01T22:28:52.431331+00:00",
+   9989.75
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2027-01-01 12:00:00+00:00",
-   "close": 49036.8,
+   "bar": "2027-01-01 16:00:00+00:00",
+   "close": 49034.3,
    "entry": false,
    "exit": true,
    "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 48"
   },
   "ETH/USD": {
-   "bar": "2027-01-01 12:00:00+00:00",
-   "close": 1615.03,
+   "bar": "2027-01-01 16:00:00+00:00",
+   "close": 1609.37,
    "entry": true,
    "exit": false,
-   "text": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 58"
+   "text": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 56"
   },
   "SOL/USD": {
-   "bar": "2027-01-01 12:00:00+00:00",
-   "close": 60.49,
+   "bar": "2027-01-01 16:00:00+00:00",
+   "close": 60.71,
    "entry": false,
    "exit": true,
-   "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 54"
+   "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 55"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2027-01-01T16:39:25.733998+00:00",
- "equity": 10026.575979356488,
+ "updated_at": "2027-01-01T22:28:52.431331+00:00",
+ "equity": 9989.747337890618,
  "prices": {
-  "BTC/USD": 49012.8,
-  "ETH/USD": 1611.81,
-  "SOL/USD": 60.58
+  "BTC/USD": 47838.1,
+  "ETH/USD": 1572.79,
+  "SOL/USD": 59.43
  },
  "error": null
 }
