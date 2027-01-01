@@ -8,23 +8,23 @@
     "qty": 0.943840119576385,
     "entry_price": 1582.07064,
     "entry_fee": 1.493221742035888,
-    "stop": 1475.3298523787248,
+    "stop": 1501.5519900612476,
     "take": Infinity,
     "opened_at": "2026-12-31 19:25:02.392281+00:00",
     "note": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 57",
-    "highest": 1582.07064
+    "highest": 1608.98
    }
   },
   "trades": []
  },
  "risk": {
-  "peak": 10000,
-  "day": "2026-12-31",
-  "day_start_equity": 10000,
+  "peak": 10008.850661910845,
+  "day": "2027-01-01",
+  "day_start_equity": 10008.850661910845,
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2026-12-31 12:00:00+00:00",
+ "last_bar": "2026-12-31 20:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -682,38 +682,42 @@
   [
    "2026-12-31T19:25:02.392281+00:00",
    9997.76
+  ],
+  [
+   "2027-01-01T00:55:14.926355+00:00",
+   10008.85
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2026-12-31 12:00:00+00:00",
-   "close": 49582.5,
+   "bar": "2026-12-31 20:00:00+00:00",
+   "close": 49331.0,
    "entry": false,
    "exit": true,
-   "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 53"
+   "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 51"
   },
   "ETH/USD": {
-   "bar": "2026-12-31 12:00:00+00:00",
-   "close": 1608.04,
+   "bar": "2026-12-31 20:00:00+00:00",
+   "close": 1597.64,
    "entry": true,
    "exit": false,
-   "text": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 57"
+   "text": "uptrend=yes | bullish: EMA trend | bearish: - | RSI 54"
   },
   "SOL/USD": {
-   "bar": "2026-12-31 12:00:00+00:00",
-   "close": 59.81,
+   "bar": "2026-12-31 20:00:00+00:00",
+   "close": 59.72,
    "entry": false,
    "exit": true,
    "text": "uptrend=no | bullish: EMA trend | bearish: - | RSI 49"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2026-12-31T19:25:02.392281+00:00",
- "equity": 9997.760540505822,
+ "updated_at": "2027-01-01T00:55:14.926355+00:00",
+ "equity": 10008.850661910845,
  "prices": {
-  "BTC/USD": 49165.8,
-  "ETH/USD": 1581.28,
-  "SOL/USD": 59.33
+  "BTC/USD": 49212.3,
+  "ETH/USD": 1593.03,
+  "SOL/USD": 59.85
  },
  "error": null
 }
