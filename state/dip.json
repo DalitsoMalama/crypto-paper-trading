@@ -7,12 +7,12 @@
  },
  "risk": {
   "peak": 10000,
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "day_start_equity": 10000,
   "daily_blocked": false,
   "halted_reason": null
  },
- "last_bar": "2026-12-31 00:00:00+00:00",
+ "last_bar": "2027-01-01 00:00:00+00:00",
  "last_exit": {},
  "history": [
   [
@@ -686,86 +686,90 @@
   [
    "2027-01-01T22:28:52.431331+00:00",
    10000
+  ],
+  [
+   "2027-01-02T02:54:40.062617+00:00",
+   10000
   ]
  ],
  "signals": {
   "BTC/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 49331.0,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 47321.1,
    "entry": false,
-   "exit": true,
-   "text": "close 4.933e+04 vs lower band 4.91e+04 / middle 4.91e+04 | RSI 52 | -19.4% vs long average"
+   "exit": false,
+   "text": "close 4.732e+04 vs lower band 4.872e+04 / middle 4.872e+04 | RSI 17 | -22.4% vs long average"
   },
   "ETH/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 1597.64,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 1548.52,
    "entry": false,
-   "exit": true,
-   "text": "close 1598 vs lower band 1576 / middle 1576 | RSI 76 | -13.5% vs long average"
+   "exit": false,
+   "text": "close 1549 vs lower band 1570 / middle 1570 | RSI 23 | -15.9% vs long average"
   },
   "SOL/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 59.72,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 58.58,
    "entry": false,
    "exit": false,
-   "text": "close 59.72 vs lower band 59.83 / middle 59.83 | RSI 40 | -21.2% vs long average"
+   "text": "close 58.58 vs lower band 59.6 / middle 59.6 | RSI 16 | -22.3% vs long average"
   },
   "XRP/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 0.73883,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 0.72916,
    "entry": false,
    "exit": false,
-   "text": "close 0.7388 vs lower band 0.7611 / middle 0.7611 | RSI 12 | -26.1% vs long average"
+   "text": "close 0.7292 vs lower band 0.7492 / middle 0.7492 | RSI 8 | -26.6% vs long average"
   },
   "ADA/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 0.124599,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 0.122442,
    "entry": false,
-   "exit": true,
-   "text": "close 0.1246 vs lower band 0.1241 / middle 0.1241 | RSI 45 | -22.8% vs long average"
+   "exit": false,
+   "text": "close 0.1224 vs lower band 0.1239 / middle 0.1239 | RSI 22 | -23.8% vs long average"
   },
   "DOGE/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 0.046098,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 0.0439483,
    "entry": false,
    "exit": false,
-   "text": "close 0.0461 vs lower band 0.04695 / middle 0.04695 | RSI 22 | -25.8% vs long average"
+   "text": "close 0.04395 vs lower band 0.04614 / middle 0.04614 | RSI 6 | -28.9% vs long average"
   },
   "AVAX/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 5.506,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 5.413,
    "entry": false,
    "exit": false,
-   "text": "close 5.506 vs lower band 5.591 / middle 5.591 | RSI 27 | -22.0% vs long average"
+   "text": "close 5.413 vs lower band 5.533 / middle 5.533 | RSI 15 | -22.9% vs long average"
   },
   "LINK/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 7.401,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 7.20925,
    "entry": false,
    "exit": false,
-   "text": "close 7.401 vs lower band 7.541 / middle 7.541 | RSI 28 | -19.9% vs long average"
+   "text": "close 7.209 vs lower band 7.443 / middle 7.443 | RSI 14 | -21.7% vs long average"
   },
   "BNB/USD": {
-   "bar": "2026-12-31 00:00:00+00:00",
-   "close": 462.9,
+   "bar": "2027-01-01 00:00:00+00:00",
+   "close": 449.45,
    "entry": false,
-   "exit": true,
-   "text": "close 462.9 vs lower band 461.8 / middle 461.8 | RSI 61 | -18.4% vs long average"
+   "exit": false,
+   "text": "close 449.4 vs lower band 458.9 / middle 458.9 | RSI 11 | -20.5% vs long average"
   }
  },
  "started_at": "2026-11-09T13:26:39.817560+00:00",
- "updated_at": "2027-01-01T22:28:52.431331+00:00",
+ "updated_at": "2027-01-02T02:54:40.062617+00:00",
  "equity": 10000,
  "prices": {
-  "BTC/USD": 47838.1,
-  "ETH/USD": 1572.79,
-  "SOL/USD": 59.43,
-  "XRP/USD": 0.73702,
-  "ADA/USD": 0.124091,
-  "DOGE/USD": 0.0443785,
-  "AVAX/USD": 5.483,
-  "LINK/USD": 7.32298,
-  "BNB/USD": 453.89
+  "BTC/USD": 47206.8,
+  "ETH/USD": 1542.3,
+  "SOL/USD": 57.84,
+  "XRP/USD": 0.72069,
+  "ADA/USD": 0.120716,
+  "DOGE/USD": 0.0437265,
+  "AVAX/USD": 5.321,
+  "LINK/USD": 7.16558,
+  "BNB/USD": 447.77
  },
  "error": null
 }
